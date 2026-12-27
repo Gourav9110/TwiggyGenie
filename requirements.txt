@@ -3,7 +3,7 @@ uvicorn
 sqlalchemy
 pydantic
 python-dotenv
-mcp
+mcp<2
 httpx
 python-multipart
 jinja2
